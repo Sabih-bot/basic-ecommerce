@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LuxoraCart - Cart</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="https://picsum.photos/seed/logo/48" alt="logo" class="me-2 rounded"> <strong>LuxoraCart</strong>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="track.html">Track Order</a></li>
+        </ul>
+        <a class="btn btn-outline-primary ms-3 position-relative" href="cart.html">
+          Cart <span id="cart-count" class="badge bg-danger ms-2">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+  <main class="mb-5">
+
+  <section class="container py-5">
+  <h2>Your Cart</h2>
+
+  <div id="cart-items" class="mt-3" style="height: 500px;">
+    <!-- Cart items will load here -->
+  </div>
+
+  <div class="mt-4 d-flex justify-content-between align-items-center">
+    <div>
+      <strong>Total:</strong>
+      <span id="cart-total">0.00</span> USD
+    </div>
+
+    <div>
+      <a class="btn btn-secondary" href="products.html">Continue Shopping</a>
+      <a class="btn btn-primary" id="checkout-btn" href="checkout.html">Checkout</a>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+  <footer class="bg-dark text-white py-4">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>© 2025 LuxoraCart. All rights reserved.</div>
+      <div>
+        <a class="text-white me-3" href="#">Privacy</a>
+        <a class="text-white" href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

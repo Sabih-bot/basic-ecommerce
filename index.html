@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LuxoraCart - Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="hi"></div>
+  <!-- Header -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="https://picsum.photos/seed/logo/48" alt="logo" class="me-2 rounded"> <strong>LuxoraCart</strong>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="track.html">Track Order</a></li>
+        </ul>
+        <a class="btn btn-outline-primary ms-3 position-relative" href="cart.html">
+          Cart <span id="cart-count" class="badge bg-danger ms-2">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+  <main class="mb-5">
+
+  <section class="container py-5">
+    <div class="row align-items-center">
+      <div class="col-md-7">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="p-5 bg-light rounded">
+                <h1>Discover Premium Products</h1>
+                <p class="lead">Fast, secure, and stylish shopping experience with LuxoraCart.</p>
+                <a href="products.html" class="btn btn-primary">Shop Now</a>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="p-5 bg-light rounded">
+                <h1>Limited Time Offers</h1>
+                <p class="lead">Grab special deals on top brands. Limited stock available.</p>
+                <a href="products.html" class="btn btn-primary">View Offers</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-5 text-center">
+        <img src="https://picsum.photos/seed/hero/600/400" class="img-fluid rounded" alt="hero">
+      </div>
+    </div>
+  </section>
+
+  <section class="container py-4">
+    <h3 class="mb-3">Featured Products</h3>
+    <div class="row" id="featured-products">
+      <!-- 6 product cards inserted by JS -->
+    </div>
+  </section>
+
+  </main>
+  <footer class="bg-dark text-white py-4">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>&copy; 2025 LuxoraCart. All rights reserved.</div>
+      <div>
+        <a class="text-white me-3" href="#">Privacy</a>
+        <a class="text-white" href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
